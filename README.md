@@ -118,20 +118,37 @@ The regex baseline extracts nothing from this document. An LLM gets the whole re
 scan artefacts: rotation, blur and speckle noise. Regenerate or enlarge the set with
 `python scripts/make_samples.py --n 50`.
 
-Baseline measured with `mrex eval samples/` (Tesseract 5.3, rule-based extractor):
+Measured with `mrex eval samples/` on an Apple M4 Pro (Tesseract 5.5.4). The LLM runs fully
+locally through Ollama; nothing leaves the machine.
 
-| Field | Rule-based |
-|---|---|
-| work_order_number | 58.3% |
-| asset_id | 58.3% |
-| service_date | 58.3% |
-| technician | 66.7% |
-| next_due_date | 75.0% |
-| parts (F1) | 52.6% |
-| **overall fields** | **64.8%** |
+| Field | Rule-based baseline | Qwen2.5-7B (local, Ollama) |
+|---|---|---|
+| work_order_number | 58.3% | 91.7% |
+| asset_id | 58.3% | 91.7% |
+| maintenance_type | 66.7% | **100%** |
+| service_date | 58.3% | **100%** |
+| technician | 66.7% | **100%** |
+| labor_hours | 58.3% | 91.7% |
+| meter_reading | 66.7% | **100%** |
+| next_due_date | 75.0% | **100%** |
+| status | 66.7% | **100%** |
+| parts (F1) | 60.0% | 76.9% |
+| **overall fields** | **63.9%** | **97.2%** |
 
-The baseline fails on every free-text note and on OCR typos in field labels. Run
-`mrex eval samples/ --provider <provider> --model <model>` to compare an LLM on the same set.
+- The baseline fails on every free-text note and on OCR typos in field labels (`Asset IO:`).
+  The LLM handles both layouts with the same prompt.
+- Results were identical across two runs (temperature 0), at about 10 s per document on a
+  laptop GPU.
+- Parts are the weakest field: OCR misreads part numbers (`B-1188` for `B-1180`), and the model
+  correctly refuses to guess them. That is the next target (see roadmap).
+
+Reproduce:
+
+```bash
+mrex eval samples                                   # baseline
+export MREX_PROVIDER=ollama MREX_MODEL=qwen2.5:7b
+mrex eval samples                                   # local LLM
+```
 
 ## Project layout
 
@@ -165,7 +182,7 @@ tests/                    pytest suite (scripted LLM + fake OCR, plus one real-O
 
 ## Roadmap
 
-- [ ] Layout-aware OCR (bounding boxes) to read tables of parts more reliably
+- [ ] Layout-aware OCR (bounding boxes) and part-number checks against a catalogue to lift parts F1
 - [ ] Vision-LLM mode that sends the page image directly, compared with OCR + text LLM
 - [ ] Per-field confidence scores and a small review UI
 - [ ] Batch concurrency and cost/latency tracking per provider
