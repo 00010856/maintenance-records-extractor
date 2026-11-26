@@ -1,0 +1,14 @@
+{
+  "work_order_number": "WO-24188",
+  "asset_id": "HVAC-221",
+  "asset_description": "Daikin rooftop HVAC unit, building B",
+  "maintenance_type": "inspection",
+  "service_date": "2026-10-16",
+  "technician": "Sophie Durand",
+  "task_description": "Visual and vibration inspection, bearing noise noted for follow-up.",
+  "parts_replaced": [],
+  "labor_hours": 2.0,
+  "meter_reading": 19669.0,
+  "next_due_date": "2027-10-16",
+  "status": "completed"
+}

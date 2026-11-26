@@ -1,0 +1,20 @@
+{
+  "work_order_number": "WO-24158",
+  "asset_id": "CNV-5530",
+  "asset_description": "Line 3 belt conveyor",
+  "maintenance_type": "corrective",
+  "service_date": "2026-01-12",
+  "technician": "Lucie Martin",
+  "task_description": "Replaced worn mechanical seal on pump shaft.",
+  "parts_replaced": [
+    {
+      "part_number": "MS-3210",
+      "description": "Mechanical seal",
+      "quantity": 1
+    }
+  ],
+  "labor_hours": 2.0,
+  "meter_reading": 16242.0,
+  "next_due_date": null,
+  "status": "deferred"
+}

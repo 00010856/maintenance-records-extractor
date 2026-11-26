@@ -1,0 +1,25 @@
+{
+  "work_order_number": "WO-24262",
+  "asset_id": "FLT-0317",
+  "asset_description": "Toyota 8FBE18 electric forklift",
+  "maintenance_type": "preventive",
+  "service_date": "2026-09-15",
+  "technician": "Lucie Martin",
+  "task_description": "Replaced oil filter and air filter, checked belt tension.",
+  "parts_replaced": [
+    {
+      "part_number": "4471-22B",
+      "description": "Oil filter",
+      "quantity": 1
+    },
+    {
+      "part_number": "2914-930",
+      "description": "Air filter element",
+      "quantity": 1
+    }
+  ],
+  "labor_hours": 4.5,
+  "meter_reading": 18701.0,
+  "next_due_date": "2026-12-14",
+  "status": "in_progress"
+}

@@ -1,0 +1,20 @@
+{
+  "work_order_number": "WO-24407",
+  "asset_id": "CMP-1042",
+  "asset_description": "Atlas Copco GA30 air compressor",
+  "maintenance_type": "corrective",
+  "service_date": "2026-08-27",
+  "technician": "Thomas Leroy",
+  "task_description": "Replaced faulty contactor causing intermittent shutdown.",
+  "parts_replaced": [
+    {
+      "part_number": "LC1D32",
+      "description": "Contactor 32A",
+      "quantity": 1
+    }
+  ],
+  "labor_hours": 3.0,
+  "meter_reading": 2187.0,
+  "next_due_date": null,
+  "status": "completed"
+}

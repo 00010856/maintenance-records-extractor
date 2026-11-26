@@ -1,0 +1,25 @@
+{
+  "work_order_number": "WO-24385",
+  "asset_id": "HVAC-221",
+  "asset_description": "Daikin rooftop HVAC unit, building B",
+  "maintenance_type": "corrective",
+  "service_date": "2026-08-18",
+  "technician": "Lucie Martin",
+  "task_description": "Repaired coolant leak, replaced hose and clamps.",
+  "parts_replaced": [
+    {
+      "part_number": "HS-2207",
+      "description": "Coolant hose",
+      "quantity": 1
+    },
+    {
+      "part_number": "CL-0050",
+      "description": "Hose clamp",
+      "quantity": 2
+    }
+  ],
+  "labor_hours": 2.5,
+  "meter_reading": 19327.0,
+  "next_due_date": null,
+  "status": "completed"
+}

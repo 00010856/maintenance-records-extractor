@@ -1,0 +1,25 @@
+{
+  "work_order_number": "WO-24471",
+  "asset_id": "PMP-0760",
+  "asset_description": "Grundfos CR 32 booster pump",
+  "maintenance_type": "corrective",
+  "service_date": "2026-03-28",
+  "technician": "Lucie Martin",
+  "task_description": "Repaired coolant leak, replaced hose and clamps.",
+  "parts_replaced": [
+    {
+      "part_number": "HS-2207",
+      "description": "Coolant hose",
+      "quantity": 1
+    },
+    {
+      "part_number": "CL-0050",
+      "description": "Hose clamp",
+      "quantity": 2
+    }
+  ],
+  "labor_hours": 3.0,
+  "meter_reading": 3154.0,
+  "next_due_date": null,
+  "status": "completed"
+}

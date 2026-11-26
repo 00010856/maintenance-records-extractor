@@ -1,0 +1,14 @@
+{
+  "work_order_number": "WO-24246",
+  "asset_id": "CMP-1042",
+  "asset_description": "Atlas Copco GA30 air compressor",
+  "maintenance_type": "inspection",
+  "service_date": "2026-03-26",
+  "technician": "Thomas Leroy",
+  "task_description": "Annual safety inspection, no defects found.",
+  "parts_replaced": [],
+  "labor_hours": 3.0,
+  "meter_reading": 19957.0,
+  "next_due_date": "2026-09-22",
+  "status": "completed"
+}

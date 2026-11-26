@@ -1,0 +1,20 @@
+{
+  "work_order_number": "WO-24040",
+  "asset_id": "HVAC-221",
+  "asset_description": "Daikin rooftop HVAC unit, building B",
+  "maintenance_type": "preventive",
+  "service_date": "2026-01-29",
+  "technician": "Sophie Durand",
+  "task_description": "Lubricated bearings and replaced drive belt.",
+  "parts_replaced": [
+    {
+      "part_number": "B-1180",
+      "description": "V-belt SPA 1180",
+      "quantity": 2
+    }
+  ],
+  "labor_hours": 2.5,
+  "meter_reading": 2700.0,
+  "next_due_date": "2026-04-29",
+  "status": "in_progress"
+}

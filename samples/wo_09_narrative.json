@@ -1,0 +1,20 @@
+{
+  "work_order_number": "WO-24348",
+  "asset_id": "FLT-0317",
+  "asset_description": "Toyota 8FBE18 electric forklift",
+  "maintenance_type": "preventive",
+  "service_date": "2026-05-10",
+  "technician": "Sophie Durand",
+  "task_description": "Changed hydraulic fluid and replaced return filter.",
+  "parts_replaced": [
+    {
+      "part_number": "HF-6021",
+      "description": "Return filter",
+      "quantity": 1
+    }
+  ],
+  "labor_hours": 4.5,
+  "meter_reading": 10347.0,
+  "next_due_date": "2027-05-10",
+  "status": "completed"
+}

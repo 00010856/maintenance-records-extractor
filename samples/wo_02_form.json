@@ -1,0 +1,25 @@
+{
+  "work_order_number": "WO-24075",
+  "asset_id": "GEN-0088",
+  "asset_description": "Caterpillar C9 standby generator",
+  "maintenance_type": "preventive",
+  "service_date": "2026-03-23",
+  "technician": "Sophie Durand",
+  "task_description": "Replaced oil filter and air filter, checked belt tension.",
+  "parts_replaced": [
+    {
+      "part_number": "4471-22B",
+      "description": "Oil filter",
+      "quantity": 1
+    },
+    {
+      "part_number": "2914-930",
+      "description": "Air filter element",
+      "quantity": 1
+    }
+  ],
+  "labor_hours": 2.0,
+  "meter_reading": 17543.0,
+  "next_due_date": "2026-06-21",
+  "status": "completed"
+}
